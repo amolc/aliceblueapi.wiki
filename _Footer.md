@@ -1,0 +1,1 @@
+All development is open source under gnu
